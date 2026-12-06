@@ -1,118 +1,150 @@
 {
- "as_of": "2026-11-16",
+ "as_of": "2026-12-04",
  "start_signal_day": "2026-11-02",
- "run_on": "2026-11-17",
- "equity": 8465.09,
- "return_pct": -15.35,
- "max_drawdown_pct": 18.7,
- "cash": 0.0,
- "spy_equity": 9800.82,
- "spy_return_pct": -1.99,
- "universe_equal_weight_return_pct": -4.58,
+ "run_on": "2026-12-06",
+ "equity": 9037.78,
+ "return_pct": -9.62,
+ "max_drawdown_pct": 25.6,
+ "cash": 33.82,
+ "spy_equity": 9643.59,
+ "spy_return_pct": -3.56,
+ "universe_equal_weight_return_pct": -5.37,
  "positions": [
   {
    "symbol": "SNDK",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 728.37,
-   "last_close": 809.11,
-   "return_pct": -27.16
+   "value": 737.88,
+   "last_close": 102.46000000000001,
+   "return_pct": -26.21
   },
   {
    "symbol": "MRNA",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 966.72,
-   "last_close": 215.27,
-   "return_pct": -3.33
+   "value": 1137.68,
+   "last_close": 253.34,
+   "return_pct": 13.77
   },
   {
    "symbol": "SPCX",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 995.05,
-   "last_close": 137.36,
-   "return_pct": -0.49
+   "value": 956.3,
+   "last_close": 132.01000000000002,
+   "return_pct": -4.37
   },
   {
    "symbol": "LITE",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 799.35,
-   "last_close": 546.0,
-   "return_pct": -20.06
+   "value": 846.01,
+   "last_close": 577.87,
+   "return_pct": -15.4
   },
   {
    "symbol": "MU",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 833.64,
-   "last_close": 719.02,
-   "return_pct": -16.64
+   "value": 842.98,
+   "last_close": 727.08,
+   "return_pct": -15.7
   },
   {
    "symbol": "DELL",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 798.48,
-   "last_close": 320.55,
-   "return_pct": -20.15
+   "value": 884.72,
+   "last_close": 355.17,
+   "return_pct": -11.53
   },
   {
    "symbol": "STX",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 811.26,
-   "last_close": 499.0,
-   "return_pct": -18.87
+   "value": 882.99,
+   "last_close": 543.12,
+   "return_pct": -11.7
   },
   {
-   "symbol": "MRVL",
-   "bought": "2026-11-03",
-   "cost": 1000.0,
-   "value": 831.57,
-   "last_close": 145.36,
-   "return_pct": -16.84
+   "symbol": "HPE",
+   "bought": "2026-12-02",
+   "cost": 902.77,
+   "value": 903.79,
+   "last_close": 46.22,
+   "return_pct": 0.11
   },
+  {
+   "symbol": "AMD",
+   "bought": "2026-12-02",
+   "cost": 902.77,
+   "value": 894.5,
+   "last_close": 451.14000000000004,
+   "return_pct": -0.92
+  },
+  {
+   "symbol": "VLO",
+   "bought": "2026-12-02",
+   "cost": 902.77,
+   "value": 917.11,
+   "last_close": 356.38,
+   "return_pct": 1.59
+  }
+ ],
+ "closed_trades": [
   {
    "symbol": "WDC",
    "bought": "2026-11-03",
-   "cost": 1000.0,
-   "value": 798.91,
-   "last_close": 280.93,
-   "return_pct": -20.11
+   "sold": "2026-12-02",
+   "return_pct": -6.89
   },
   {
    "symbol": "INTC",
    "bought": "2026-11-03",
-   "cost": 1000.0,
-   "value": 901.75,
-   "last_close": 55.470000000000006,
-   "return_pct": -9.83
+   "sold": "2026-12-02",
+   "return_pct": -1.43
+  },
+  {
+   "symbol": "MRVL",
+   "bought": "2026-11-03",
+   "sold": "2026-12-02",
+   "return_pct": -17.47
   }
  ],
- "closed_trades": [],
  "orders_for_next_open": {
   "sell": [],
   "buy": []
  },
  "closed_trade_stats": {
-  "trades": 0,
-  "win_rate_pct": null,
-  "avg_trade_pct": null,
-  "avg_vs_spy_pct": null
+  "trades": 3,
+  "win_rate_pct": 0.0,
+  "avg_trade_pct": -8.6,
+  "avg_vs_spy_pct": -6.63
  },
  "equity_curve": {
   "2026-11-02": 10000.0,
-  "2026-11-03": 10009.88,
+  "2026-11-03": 10009.87,
   "2026-11-04": 9533.92,
-  "2026-11-05": 8135.42,
+  "2026-11-05": 8135.41,
   "2026-11-06": 8495.03,
   "2026-11-09": 9117.2,
-  "2026-11-10": 8934.22,
+  "2026-11-10": 8934.21,
   "2026-11-11": 9599.17,
   "2026-11-12": 9368.34,
   "2026-11-13": 9007.87,
-  "2026-11-16": 8465.09
+  "2026-11-16": 8465.09,
+  "2026-11-17": 8496.25,
+  "2026-11-18": 8406.07,
+  "2026-11-19": 8329.85,
+  "2026-11-20": 7446.84,
+  "2026-11-23": 8490.57,
+  "2026-11-24": 7879.72,
+  "2026-11-25": 7757.02,
+  "2026-11-27": 8298.69,
+  "2026-11-30": 8788.14,
+  "2026-12-01": 9140.35,
+  "2026-12-02": 9080.39,
+  "2026-12-03": 9363.26,
+  "2026-12-04": 9037.78
  }
 }
