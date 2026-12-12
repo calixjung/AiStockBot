@@ -1,94 +1,94 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-11",
  "start_signal_day": "2026-11-02",
- "run_on": "2026-12-06",
- "equity": 9037.78,
- "return_pct": -9.62,
+ "run_on": "2026-12-12",
+ "equity": 8564.1,
+ "return_pct": -14.36,
  "max_drawdown_pct": 25.6,
  "cash": 33.82,
- "spy_equity": 9643.59,
- "spy_return_pct": -3.56,
- "universe_equal_weight_return_pct": -5.37,
+ "spy_equity": 9341.74,
+ "spy_return_pct": -6.58,
+ "universe_equal_weight_return_pct": -9.22,
  "positions": [
   {
    "symbol": "SNDK",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 737.88,
-   "last_close": 102.46000000000001,
-   "return_pct": -26.21
+   "value": 616.39,
+   "last_close": 85.59,
+   "return_pct": -38.36
   },
   {
    "symbol": "MRNA",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 1137.68,
-   "last_close": 253.34,
-   "return_pct": 13.77
+   "value": 1055.82,
+   "last_close": 235.11,
+   "return_pct": 5.58
   },
   {
    "symbol": "SPCX",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 956.3,
-   "last_close": 132.01000000000002,
-   "return_pct": -4.37
+   "value": 1048.66,
+   "last_close": 144.76000000000002,
+   "return_pct": 4.87
   },
   {
    "symbol": "LITE",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 846.01,
-   "last_close": 577.87,
-   "return_pct": -15.4
+   "value": 841.49,
+   "last_close": 574.78,
+   "return_pct": -15.85
   },
   {
    "symbol": "MU",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 842.98,
-   "last_close": 727.08,
-   "return_pct": -15.7
+   "value": 877.38,
+   "last_close": 756.75,
+   "return_pct": -12.26
   },
   {
    "symbol": "DELL",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 884.72,
-   "last_close": 355.17,
-   "return_pct": -11.53
+   "value": 749.28,
+   "last_close": 300.8,
+   "return_pct": -25.07
   },
   {
    "symbol": "STX",
    "bought": "2026-11-03",
    "cost": 1000.0,
-   "value": 882.99,
-   "last_close": 543.12,
-   "return_pct": -11.7
+   "value": 828.4,
+   "last_close": 509.54,
+   "return_pct": -17.16
   },
   {
    "symbol": "HPE",
    "bought": "2026-12-02",
    "cost": 902.77,
-   "value": 903.79,
-   "last_close": 46.22,
-   "return_pct": 0.11
+   "value": 824.01,
+   "last_close": 42.14,
+   "return_pct": -8.72
   },
   {
    "symbol": "AMD",
    "bought": "2026-12-02",
    "cost": 902.77,
-   "value": 894.5,
-   "last_close": 451.14000000000004,
-   "return_pct": -0.92
+   "value": 833.31,
+   "last_close": 420.28000000000003,
+   "return_pct": -7.69
   },
   {
    "symbol": "VLO",
    "bought": "2026-12-02",
    "cost": 902.77,
-   "value": 917.11,
-   "last_close": 356.38,
-   "return_pct": 1.59
+   "value": 855.55,
+   "last_close": 332.46000000000004,
+   "return_pct": -5.23
   }
  ],
  "closed_trades": [
@@ -145,6 +145,11 @@
   "2026-12-01": 9140.35,
   "2026-12-02": 9080.39,
   "2026-12-03": 9363.26,
-  "2026-12-04": 9037.78
+  "2026-12-04": 9037.78,
+  "2026-12-07": 8645.52,
+  "2026-12-08": 8728.96,
+  "2026-12-09": 8981.2,
+  "2026-12-10": 8555.27,
+  "2026-12-11": 8564.1
  }
 }
